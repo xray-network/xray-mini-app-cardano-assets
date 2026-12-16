@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "wiki-mini-apps-cardano-assets-docs",
+  "name": "wiki-xray-mini-app-cardano-assets-docs",
   "compatibility_date": "2026-11-11",
   "workers_dev": false,
   "assets": {

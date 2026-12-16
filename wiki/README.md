@@ -15,6 +15,6 @@ npm run build --workspaces=false
 npm run deploy --workspaces=false
 ```
 
-Development and preview use port 10014. The `wiki-mini-apps-cardano-assets-docs` Worker serves `build/mini-apps/cardano-assets`
+Development and preview use port 10014. The `wiki-xray-mini-app-cardano-assets-docs` Worker serves `build/mini-apps/cardano-assets`
 through its exact path and wildcard route. Rspress builds with base `/mini-apps/cardano-assets/`; Wrangler uploads
 `build/` so requests keep that prefix. The build does not deploy.
