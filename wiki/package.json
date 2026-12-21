@@ -6,7 +6,7 @@
   "type": "module",
   "packageManager": "npm@10.8.2",
   "description": "Explore your Cardano assets inside XRAY App.",
-  "homepage": "https://wiki.xraynetwork.io/mini-apps/cardano-assets/",
+  "homepage": "https://wiki.xraynetwork.io/mini-apps/xray-cardano-assets/",
   "scripts": {
     "dev": "rspress dev --host 0.0.0.0 --port 10014",
     "build": "rspress build",
